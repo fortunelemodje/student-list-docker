@@ -1,0 +1,10 @@
+# Données du registre Docker (lourdes et inutiles sur GitHub)
+registry/registry-data/
+
+# Fichiers système / temporaires
+*.log
+.DS_Store
+Thumbs.db
+
+# Fichiers d'environnement éventuels
+.env
